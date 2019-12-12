@@ -54,7 +54,7 @@ Download source from here: https://github.com/undera/jmeter-plugins-webdriver
 
 Then change file src\main\java\com\googlecode\jmeter\plugins\webdriver\config\ChromeDriverConfig.java.
 
-[[https://github.com/justanothercodevan/MyPersonalWiki/blob/master/pics/image2019-6-25_12-9-23.png|alt=webdriver_settings]]
+[[https://github.com/justanothercodevan/MyPersonalWiki/blob/master/pics/webdriver_change.png|alt=webdriver_settings]]
 
 Add lines in green and comment line in red.
 
