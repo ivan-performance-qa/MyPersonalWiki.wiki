@@ -4,7 +4,7 @@ Contents:
 # Setup for testing on Linux
 Update apt
 
-```Shell
+```shell
 sudo apt-get update
 sudo apt-get upgrade
 ```
