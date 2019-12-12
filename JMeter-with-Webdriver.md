@@ -4,7 +4,7 @@ Contents:
 # Setup for testing on Linux
 Update apt
 
-```sudo apt-get update
+```sudo apt-get update;
 sudo apt-get upgrade```
 
 Possibly you will have to fix problems
