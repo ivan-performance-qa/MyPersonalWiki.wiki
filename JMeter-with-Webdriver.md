@@ -54,7 +54,9 @@ Then change file src\main\java\com\googlecode\jmeter\plugins\webdriver\config\Ch
 
 Add lines in green and comment line in red.
 
-```ChromeOptions chromeOptions = new ChromeOptions();
+```
+ChromeOptions chromeOptions = new ChromeOptions();
 chromeOptions.addArguments("use-fake-ui-for-media-stream");
 chromeOptions.addArguments("use-fake-device-for-media-stream");
-capabilities.setCapability(ChromeOptions.CAPABILITY, chromeOptions);```
+capabilities.setCapability(ChromeOptions.CAPABILITY, chromeOptions);
+```
