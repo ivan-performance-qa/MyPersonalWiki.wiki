@@ -42,5 +42,13 @@ Optionally set up chrome driver
 
 `sudo chmod +x /usr/bin/chromedriver`
 
+# Enable fake device camera
 
+You have to recomplile JMeter webdriver library with enabled corresponding Chrome options because you can't change them from JMeter GUI.
+
+Download source from here: https://github.com/undera/jmeter-plugins-webdriver
+
+Then change file src\main\java\com\googlecode\jmeter\plugins\webdriver\config\ChromeDriverConfig.java.
+
+https://imgur.com/a/EPA4s94
 
