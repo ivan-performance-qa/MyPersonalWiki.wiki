@@ -1,5 +1,6 @@
 Contents:
 * [Setup for testing on Linux](https://github.com/justanothercodevan/MyPersonalWiki/wiki/JMeter-with-Webdriver#setup-for-testing-on-linux)
+* [Enable fake device camera](https://github.com/justanothercodevan/MyPersonalWiki/wiki/JMeter-with-Webdriver#enable-fake-device-camera)
 
 # Setup for testing on Linux
 Update apt
