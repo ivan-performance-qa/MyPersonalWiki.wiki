@@ -4,7 +4,7 @@ Contents:
 # Setup for testing on Linux
 Update apt
 
-```sh
+```
 sudo apt-get update
 sudo apt-get upgrade
 ```
@@ -19,29 +19,31 @@ Install additional libs
 
 Install chrome
 
-`wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb`
-
-`sudo dpkg -i google-chrome-stable_current_amd64.deb`
+```
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+sudo dpkg -i google-chrome-stable_current_amd64.deb
+```
 
 Setup virtual monitor
 
-`nohup xvfb :0  xvfb.log &` or `xvfb :0 >& /dev/null &`
-
-`export DISPLAY=:0`
+```
+nohup xvfb :0  xvfb.log &` or `xvfb :0 >& /dev/null &
+export DISPLAY=:0
+```
 
 Download chrome driver
 
-`wget https://chromedriver.storage.googleapis.com/78.0.3904.70/chromedriver_linux64.zip`
-
-`unzip chromedriver_linux64.zip`
+```
+wget https://chromedriver.storage.googleapis.com/78.0.3904.70/chromedriver_linux64.zip
+unzip chromedriver_linux64.zip
+```
 
 Optionally set up chrome driver
 
-`sudo mv chromedriver /usr/bin/chromedriver`
-
-`sudo chown root:root /usr/bin/chromedriver`
-
-`sudo chmod +x /usr/bin/chromedriver`
+```sudo mv chromedriver /usr/bin/chromedriver
+sudo chown root:root /usr/bin/chromedriver
+sudo chmod +x /usr/bin/chromedriver
+```
 
 # Enable fake device camera
 
