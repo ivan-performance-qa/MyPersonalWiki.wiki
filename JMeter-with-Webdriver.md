@@ -50,5 +50,5 @@ Download source from here: https://github.com/undera/jmeter-plugins-webdriver
 
 Then change file src\main\java\com\googlecode\jmeter\plugins\webdriver\config\ChromeDriverConfig.java.
 
-![](https://imgur.com/a/EPA4s94)
+![dd](https://imgur.com/a/EPA4s94)
 
