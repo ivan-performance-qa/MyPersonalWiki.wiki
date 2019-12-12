@@ -63,3 +63,17 @@ chromeOptions.addArguments("use-fake-ui-for-media-stream");
 chromeOptions.addArguments("use-fake-device-for-media-stream");
 capabilities.setCapability(ChromeOptions.CAPABILITY, chromeOptions);
 ```
+
+Then you have to recompile library. Install Maven (JAVA_HOME system variable should be configured if it's not). Change directory to your webdriver folder with pom.xml.
+
+You can use maven compile, but then you have to create jar manually.
+```
+D:\Tools\apache-maven-3.6.1\bin\mvn clean compile
+cd "D:\jmeter-plugins-webdriver-master\target\classes"
+"C:\Program Files\Java\jdk1.8.0_191\bin\jar" cf jmeter-plugins-webdriver-3.0.jar .\com\
+```
+Or use maven package.
+
+`D:\Tools\apache-maven-3.6.1\bin\mvn clean -Dmaven.test.skip=true package`
+
+**Take care and check, that Chrome driver in your JMeter /lib folder has the same or higher version as in pom.xml. Overwise you can receive error that option is unknown during running the JMeter scenario.**
