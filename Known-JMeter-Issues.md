@@ -2,7 +2,13 @@
 
 If you see something like on the picture below it means that you didn't tune your host TCP settings. 
 
-Use guide from here: https://stackoverflow.com/questions/410616/increasing-the-maximum-number-of-tcp-ip-connections-in-linux 
+More details: 
+
+https://stackoverflow.com/questions/410616/increasing-the-maximum-number-of-tcp-ip-connections-in-linux 
+
+http://maxidrom.net/archives/1478
+
+https://habr.com/ru/company/otus/blog/340870/
 
 Edit /etc/sysctl.conf then use sudo sysctl -p.
 
