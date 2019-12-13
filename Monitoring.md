@@ -97,6 +97,8 @@ Add your hosts to the list with sudo nano /etc/ansible/hosts. For example add IP
 
 # Nmon
 
+Install and run
+
 ```
 sudo apt-get install nmon
 nmon -f -s 5 -c 960 -t
