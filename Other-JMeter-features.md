@@ -63,9 +63,14 @@ Edit _reportgenerator.properties_ if you need some filters.
 Create setenv.sh in bin folder to increase heap and enable gc logging:
 
 ```
+# Until Java 8
+HEAP="-Xms3500m -Xmx3500m"
+VERBOSE_GC="-XX:+PrintGCDetails -Xloggc:gc_logs/gc_jmeter_%p.log"
+#From Java 9
 HEAP="-Xms3500m -Xmx3500m -XX:MetaspaceSize=200M -XX:MaxMetaspaceSize=256m"
 VERBOSE_GC="-Xlog:gc*,gc+age=trace,gc+heap=debug:file=gc_logs/gc_jmeter_%p.log"
 ```
+Full version on those parameters is available in jmeter file.
 
 On each slave start
 
