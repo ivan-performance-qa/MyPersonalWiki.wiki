@@ -18,6 +18,7 @@ beanshell.init.file=/home/ubuntu/apache-jmeter-5.1.1/bin/simple-table-server.bsh
 ```
 
 # Distributed Testing Configuration
+## Useful links
 http://www.testingdiaries.com/jmeter-on-aws/
 
 https://www.artofsoftwaredevelopment.com/performance/performance-testing-in-the-cloud-with-jmeter-aws
