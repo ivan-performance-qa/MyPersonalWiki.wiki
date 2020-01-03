@@ -7,7 +7,7 @@ More details:
 * http://maxidrom.net/archives/1478
 * https://habr.com/ru/company/otus/blog/340870/
 
-Edit /etc/sysctl.conf then use sudo sysctl -p.
+Edit /etc/sysctl.conf then use `sudo sysctl -p`.
 
 ```
 net.ipv4.ip_local_port_range=15000 61000
