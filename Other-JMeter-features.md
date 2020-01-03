@@ -21,7 +21,7 @@ beanshell.init.file=/home/ubuntu/apache-jmeter-5.1.1/bin/simple-table-server.bsh
 ## Useful links
 * https://jmeter.apache.org/usermanual/jmeter_distributed_testing_step_by_step.html
 * http://www.testingdiaries.com/jmeter-on-aws/
-*https://www.artofsoftwaredevelopment.com/performance/performance-testing-in-the-cloud-with-jmeter-aws
+* https://www.artofsoftwaredevelopment.com/performance/performance-testing-in-the-cloud-with-jmeter-aws
 ## Set up hosts
 Update packet manager:
 ```
