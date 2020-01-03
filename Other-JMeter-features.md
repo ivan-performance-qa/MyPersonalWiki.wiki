@@ -53,7 +53,9 @@ scp rmi_keystore.jks admin@[slave_ip]:/home/admin/apache-jmeter-5.1.1/bin/rmi_ke
 ```
 Send all required external libs to slaves:
 
-`scp /home/admin/apache-jmeter-5.1.1/lib/ext/jmeter-plugins-* admin@[slave_ip]:/home/admin/apache-jmeter-5.1.1/lib/ext/`
+```
+scp /home/admin/apache-jmeter-5.1.1/lib/ext/jmeter-plugins-* admin@[slave_ip]:/home/admin/apache-jmeter-5.1.1/lib/ext/
+```
 
 Edit _jmeter.properties_ or _user.properties_ file:
 
