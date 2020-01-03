@@ -57,7 +57,7 @@ Send all required external libs to slaves:
 scp /home/admin/apache-jmeter-5.1.1/lib/ext/jmeter-plugins-* admin@[slave_ip]:/home/admin/apache-jmeter-5.1.1/lib/ext/
 ```
 
-Edit _jmeter.properties_ or _user.properties_ file:
+Edit _user.properties_ file:
 
 * for slaves set server_port (use it with IP address to connect from master) and server.rmi.localport
 * for master set remote_hosts and client.rmi.localport
@@ -66,7 +66,7 @@ Edit _jmeter.properties_ or _user.properties_ file:
 
 Note that _statistical_ mode leads to data loss (0 threads in csv and incorrect values), but decreases network usage.
 
-Edit _reportgenerator.properties_ if you need some filters.
+Edit other properties by reassigning them in _user.properties_ (_reportgenerator_ if you need some filter, etc.)
 
 Create setenv.sh in bin folder to increase heap and enable gc logging:
 
