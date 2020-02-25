@@ -112,7 +112,7 @@ JMeter has included option generating HTML reports using CSV results file. You c
 
 Take care because jmeter.save.saveservice options should be configured properly (in last JMeter versions they are correct by default).
 
-My options for better work with that dahsboard:
+My options for better work with that dashboard:
 
 ```
 jmeter.save.saveservice.timestamp_format = yyyy/MM/dd HH:mm:ss
