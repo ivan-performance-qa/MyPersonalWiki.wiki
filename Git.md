@@ -17,6 +17,6 @@ Now you can return your changes:
 ```
 git stash pop 0
 ```   
-Then make git push and create Pull Request in your Bitbucket menu.  
+Then make git push and create Pull Request from Bitbucket menu.  
 
 
