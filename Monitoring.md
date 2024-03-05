@@ -96,16 +96,17 @@ Add your hosts to the list with sudo nano /etc/ansible/hosts. For example add IP
 `ansible -m command -a "sudo systemctl start telegraf" allservers`
 
 # Nmon
-
-Install and run
-
+Install and run  
 ```
 sudo apt-get install nmon
 nmon -f -s 5 -c 960 -t
 ```
 
-It will make measurement every 5 sec 960 times.
-
-To visualize results you can use nmonchart: http://nmon.sourceforge.net/pmwiki.php?n=Site.Nmonchart. But that tool requires Korn shell to be installed.
-
-To analyze on Windows host you can use tool written in Java: https://nmonvisualizer.github.io/nmonvisualizer/
+It will make measurement every 5 sec 960 times.  
+To visualize results you can use nmonchart: http://nmon.sourceforge.net/pmwiki.php?n=Site.Nmonchart. But that tool requires Korn shell to be installed.  
+To analyze on Windows host you can use tool written in Java: https://nmonvisualizer.github.io/nmonvisualizer/.  
+# Netdata
+To start service:
+`brew services start netdata`  
+If you don't need a background service you can just run:
+ `/usr/local/sbin/netdata -D`
