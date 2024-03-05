@@ -18,5 +18,9 @@ Now you can return your changes:
 git stash pop 0
 ```   
 Then make git push and create Pull Request from Bitbucket menu.  
+### Remote
+```
+git remote set-url  origin ssh://git@bitbucket.yoursite.com:[port]
+```
 
 
