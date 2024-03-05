@@ -1,0 +1,1 @@
+`cat users.csv | grep 2024/01/01 | grep false | sed 's/.*noname\([^ @]*\)@.*/\1/' >> filtered_email.csv`
